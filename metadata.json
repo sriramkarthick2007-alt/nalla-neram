@@ -1,0 +1,6 @@
+{
+  "name": "கௌரி பஞ்சாங்கம்",
+  "description": "ஸ்ரீ பூ. ரெத்னராம் நிவாஸ் நகைத் தொழிலகம் — ஆயுட்கால தினசரி கௌரி ஓரை பஞ்சாங்கம் (ஆஃப்லைன் தமிழ் நாள்காட்டி)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
